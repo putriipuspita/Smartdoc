@@ -64,36 +64,6 @@ flowchart LR
 
 ---
 
-## Struktur Proyek
-
-```text
-SmartDoc/
-├── Backend_SmartDoc.ipynb          # Notebook backend FastAPI + GLiNER + BGE-M3 (Google Colab)
-├── index.html                      # Entry HTML aplikasi web
-├── package.json                    # Konfigurasi & dependensi React + Vite + Tailwind
-├── public/
-│   ├── logo.png                    # Logo SmartDoc
-│   └── gambar/                     # Ikon berkas (PDF, Word, Excel, PowerPoint)
-└── src/
-    ├── main.jsx                    # Entry point React
-    ├── App.jsx                     # Pengaturan state & navigasi utama
-    ├── styles/
-    │   └── index.css               # Gaya utama & konfigurasi Tailwind CSS
-    ├── services/
-    │   └── layananApi.js           # Integrasi REST API, upload bertahap, dan preview blob PDF
-    └── components/
-        ├── Navigasi.jsx            # Header navigasi & tombol Upload Satuan / Upload Banyak
-        ├── PencarianUtama.jsx      # Search bar dengan auto-reset otomatis
-        ├── TabelDokumenUtama.jsx   # Tabel arsip dokumen dengan paginasi
-        ├── HasilPencarianDokumen.jsx # Grid hasil pencarian & workspace pratinjau + metadata
-        ├── KartuDokumen.jsx        # Kartu ringkasan dokumen + skor kecocokan
-        ├── ModalUnggah.jsx         # Modal unggah dokumen satuan
-        ├── ModalUnggahBanyak.jsx   # Modal unggah banyak berkas dengan indikator progres
-        ├── ModalDetailDokumen.jsx  # Modal detail dokumen
-        └── ModalKonfirmasiHapus.jsx # Dialog konfirmasi hapus dokumen
-```
-
----
 
 ## Panduan Menjalankan Proyek
 
@@ -114,9 +84,3 @@ SmartDoc/
 3. Buka **`http://localhost:5173`** di browser.
 
 ---
-
-## Pengembangan Selanjutnya (*Future Work*)
-
-- Integrasi **OCR** (*Optical Character Recognition*) untuk mendukung pembacaan dokumen PDF hasil pindaian gambar (*scanned PDF*).
-- Eksperimen ***fine-tuning* GLiNER** pada korpus surat dinas berbahasa Indonesia yang dianotasi secara manual untuk meningkatkan akurasi entitas khusus.
-- Deployment backend secara persisten pada server berbasis kontainer (seperti *Hugging Face Spaces* atau *Cloud GPU*) agar dapat diakses 24 jam tanpa sesi Colab aktif.
