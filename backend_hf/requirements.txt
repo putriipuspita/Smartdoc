@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+PyMuPDF
+python-docx
+openpyxl
+python-pptx
+chromadb
+sentence-transformers
+gliner
+sentencepiece
+protobuf
